@@ -1,0 +1,55 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif; /* Fallback font family */
+    text-align: center; /* Center-align text */
+    margin: 0; /* Remove default margin */
+    background-color: #FADADD; /* Set background color to light pink */
+}
+
+#container {
+    display: flex; /* Use flexbox layout */
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center; /* Center-align items horizontally */
+    justify-content: center; /* Center-align items vertically */
+    height: 100vh; /* Make the container full viewport height */
+}
+
+#image-container {
+    /* This container will hold the images */
+}
+
+#question {
+    font-family: 'Sacramento', cursive; /* Apply Sacramento font to the question */
+    font-size: 52px; /* Set font size for the question */
+}
+
+#options {
+    margin-top: 20px; /* Add space above the options */
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 26px;
+    font-family: 'Sacramento', cursive;
+    background-color: #fb607f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px; /* Makes edges rounded but not circular */
+}
+button:hover {
+    background-color: #ff4c61; /* Darker pink on hover */
+}
+
+#play-music {
+    padding: 40px 80px;        /* Twice as big */
+    font-size: 40px;            /* Twice the previous font size */
+    border-radius: 12px;
+    background-color: #fb607f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;           /* More space from top */
+}
